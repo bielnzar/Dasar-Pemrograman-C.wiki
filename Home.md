@@ -1,18 +1,17 @@
 # Selamat Datang di Wiki Modul Dasar Pemrograman C
 
-Ini adalah pusat dokumentasi dan materi untuk Kelas Dasar Pemrograman RakitCode Academy. Silahkan gunakan daftar isi di bawah ini untuk memudahkan navigasi ke setiap modul.
+Pusat dokumentasi dan materi untuk Kelas Dasar Pemrograman Abdi Pesantren CSSMoRA ITS pada Pondok Pesantren Al-Ishlah Sendangagung, Paciran, Lamongan. Silahkan gunakan daftar isi di bawah ini untuk memudahkan navigasi ke setiap modul.
 
 Selamat Berpetualang!
 
 ## Daftar Materi
-* **[Prerequisite](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Prerequisite)**
-* **[Sesi 1 - Pengenalan Pemrograman dan Algoritma Dasar](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-1)**
-* **[Sesi 2 - Dasar Pemrograman C](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-2)**
-* **[Sesi 3 - Percabangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-3)**
-* **[Sesi 4 - Perulangan](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-4)**
-* **[Sesi 5 - Array & String](https://github.com/rakitcode/Modul-DasarPemrograman/wiki/Sesi-5)**
+* **[Prerequisite](https://github.com/bielnzar/Dasar-Pemrograman-C/wiki/Prerequisite)**
+* **[1 - Pengenalan Bahasa C](https://github.com/bielnzar/Dasar-Pemrograman-C/wiki/1-Pengenalan-Bahasa-C)**
+* **[2 - Percabangan](https://github.com/bielnzar/Dasar-Pemrograman-C/wiki/2-Percabangan)**
+* **[3 - Perulangan](https://github.com/bielnzar/Dasar-Pemrograman-C/wiki/3-Perulangan)**
+* **[4 - Array & String](https://github.com/bielnzar/Dasar-Pemrograman-C/wiki/4-Array-String)**
 
-> Bareng RakitCode, Belajar Coding Jadi Gampang 🚀
+> Abdi Pesantren 2026! Lets Serve, Learn, and Grow together! 🚀
 
 ---
 
