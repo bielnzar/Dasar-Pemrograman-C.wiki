@@ -1,4 +1,4 @@
-# Sesi 4 - Perulangan 🔄
+# 3 - Perulangan 🔄
 
 ## Pengenalan Perulangan
 
@@ -317,5 +317,5 @@ int main() {
 ---
 
 <p align="center">
-  <b>© 2025 Tim RakitCode Academy.</b>
+  <b>© 2026 CSSMoRA ITS.</b>
 </p>

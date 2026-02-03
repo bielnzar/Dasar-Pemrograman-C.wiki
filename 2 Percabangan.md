@@ -1,4 +1,4 @@
-# Sesi 3 - Percabangan 🔀
+# 2 - Percabangan 🔀
 
 ## Apa itu Percabangan?
 
@@ -397,5 +397,5 @@ Ganjil
 ---
 
 <p align="center">
-  <b>© 2025 Tim RakitCode Academy.</b>
+  <b>© 2026 CSSMoRA ITS.</b>
 </p>

@@ -1,4 +1,4 @@
-# Sesi 5 - Array & String ⛓️
+# 4 - Array & String ⛓️
 
 Modul ini akan membahas dua konsep dasar dalam pemrograman C yaitu **Array** dan **String**. Cekidot!
 
@@ -377,5 +377,5 @@ Array dan String adalah fondasi penting dalam pemrograman C:
 ---
 
 <p align="center">
-  <b>© 2025 Tim RakitCode Academy.</b>
+  <b>© 2026 CSSMoRA ITS.</b>
 </p>

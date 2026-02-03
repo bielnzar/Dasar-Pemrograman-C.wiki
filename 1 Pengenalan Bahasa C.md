@@ -1,12 +1,6 @@
 <div align="center">
 
-# Sesi 2 - Dasar Pemrograman C
-
-</div>
-
-<div align="center">
-
-# Pengenalan Bahasa C
+# 1 - Pengenalan Bahasa C
 
 </div>
 
@@ -705,5 +699,5 @@ Selain operator-operator yang telah dijelaskan sebelumnya, terdapat beberapa ope
 ---
 
 <p align="center">
-  <b>© 2025 Tim RakitCode Academy.</b>
+  <b>© 2026 CSSMoRA ITS.</b>
 </p>
